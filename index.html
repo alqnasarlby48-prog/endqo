@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdulrahman Hany &amp; Omar — Web &amp; Python Developers</title>
+  <meta
+    name="description"
+    content="Portfolio of Abdulrahman Hany and Omar — building practical web apps, Arabic RTL tools, and Python backends. Creators of A Store and Daftar Al-Mutjar."
+  />
+  <meta name="theme-color" content="#07090c" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- Subtle atmospheric background layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-spotlight" id="bgSpotlight" aria-hidden="true"></div>
+
+  <!-- Reading progress bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress-bar" id="scrollProgress"></span>
+  </div>
+
+  <!-- ========================================================================
+       Header / Navigation
+       ======================================================================== -->
+  <header class="site-header" id="header">
+    <div class="container nav-inner">
+      <a class="brand" href="#hero" aria-label="Abdulrahman and Omar — Home">
+        <span class="brand-mark" aria-hidden="true">A&amp;O</span>
+        <span class="brand-name" data-i18n="brand">Abdulrahman &amp; Omar</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li class="nav-indicator" id="navIndicator" aria-hidden="true"></li>
+          <li><a class="nav-link" href="#about" data-i18n="navAbout">About</a></li>
+          <li><a class="nav-link" href="#skills" data-i18n="navSkills">Skills</a></li>
+          <li><a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a></li>
+          <li><a class="nav-link" href="#team" data-i18n="navTeam">Team</a></li>
+          <li><a class="nav-link" href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-controls">
+        <button
+          class="lang-toggle"
+          id="langToggle"
+          type="button"
+          aria-label="Switch language to Arabic"
+          title="Switch EN / AR"
+        >
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20"></path>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="langLabel">العربية</span>
+        </button>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <ul>
+        <li><a href="#about" data-i18n="navAbout">About</a></li>
+        <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+        <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+        <li><a href="#team" data-i18n="navTeam">Team</a></li>
+        <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ========================================================================
+       Main Content
+       ======================================================================== -->
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill hero-enter" style="--d: 0ms">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroStatus">2 live web apps · Open for projects &amp; collaborations</span>
+          </div>
+
+          <h1 class="hero-title hero-enter" style="--d: 80ms">
+            <span data-i18n="heroNameMain">Abdulrahman</span><span class="accent-dot">.</span>
+            <span class="heroNameMain" data-i18n="heroPartner">&amp; Omar</span>
+          </h1>
+
+          <p class="hero-role hero-enter" style="--d: 150ms" data-i18n="heroRole">
+            Front-end and Python developers building fast web apps, Arabic RTL tools, and practical AI agents.
+          </p>
+
+          <div class="hero-actions hero-enter" style="--d: 220ms">
+            <a class="btn btn-primary" href="#projects">
+              <span data-i18n="heroCtaPrimary">Explore live projects</span>
+              <svg class="dir-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#team" data-i18n="heroCtaTeam">Meet the team</a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="heroCtaContact">Get in touch</a>
+          </div>
+
+          <div class="hero-stats hero-enter" style="--d: 290ms">
+            <div class="stat-item">
+              <span class="stat-value">02</span>
+              <span class="stat-label" data-i18n="statApps">Live Web Apps</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">08</span>
+              <span class="stat-label" data-i18n="statStack">Core Technologies</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">AR / EN</span>
+              <span class="stat-label" data-i18n="statLang">RTL &amp; LTR UI</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Live</span>
+              <span class="stat-label" data-i18n="statDeploy">Railway &amp; GH Pages</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive tabbed code card -->
+        <aside class="profile-card hero-enter" style="--d: 180ms" aria-label="Developer profile summary">
+          <div class="profile-card-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="code-tabs" role="tablist" aria-label="Profile snippet tabs">
+              <button class="code-tab active" type="button" role="tab" aria-selected="true" data-tab="profile">profile.py</button>
+              <button class="code-tab" type="button" role="tab" aria-selected="false" data-tab="team">team.json</button>
+              <button class="code-tab" type="button" role="tab" aria-selected="false" data-tab="shipped">shipped.sh</button>
+            </div>
+            <button class="copy-code-btn" id="copyCodeBtn" type="button" aria-label="Copy code snippet" title="Copy snippet">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+
+          <div class="profile-card-body" dir="ltr">
+            <pre class="profile-code active" data-panel="profile"><code><span class="code-line"><span class="code-ln">1</span><span><span class="tok-key">team</span> = {</span></span>
+<span class="code-line"><span class="code-ln">2</span><span>  <span class="tok-muted">"name"</span>: <span class="tok-accent">"Abdulrahman &amp; Omar"</span>,</span></span>
+<span class="code-line"><span class="code-ln">3</span><span>  <span class="tok-muted">"frontend"</span>: [<span class="tok-accent">"HTML"</span>, <span class="tok-accent">"CSS"</span>, <span class="tok-accent">"JS"</span>, <span class="tok-accent">"React"</span>],</span></span>
+<span class="code-line"><span class="code-ln">4</span><span>  <span class="tok-muted">"backend"</span>: [<span class="tok-accent">"Python"</span>, <span class="tok-accent">"Flask"</span>],</span></span>
+<span class="code-line"><span class="code-ln">5</span><span>  <span class="tok-muted">"database"</span>: <span class="tok-accent">"MongoDB"</span>,</span></span>
+<span class="code-line"><span class="code-ln">6</span><span>  <span class="tok-muted">"projects"</span>: [</span></span>
+<span class="code-line"><span class="code-ln">7</span><span>    <span class="tok-accent">"A Store"</span>,</span></span>
+<span class="code-line"><span class="code-ln">8</span><span>    <span class="tok-accent">"Daftar Al-Mutjar"</span>,</span></span>
+<span class="code-line"><span class="code-ln">9</span><span>  ],</span></span>
+<span class="code-line"><span class="code-ln">10</span><span>  <span class="tok-muted">"exploring"</span>: <span class="tok-accent">"Python AI agents"</span>,</span></span>
+<span class="code-line"><span class="code-ln">11</span><span>}</span></span></code></pre>
+
+            <pre class="profile-code" data-panel="team" hidden><code><span class="code-line"><span class="code-ln">1</span><span>{</span></span>
+<span class="code-line"><span class="code-ln">2</span><span>  <span class="tok-muted">"Abdulrahman"</span>: {</span></span>
+<span class="code-line"><span class="code-ln">3</span><span>    <span class="tok-muted">"role"</span>: <span class="tok-accent">"Front-end &amp; Python"</span>,</span></span>
+<span class="code-line"><span class="code-ln">4</span><span>    <span class="tok-muted">"stack"</span>: <span class="tok-accent">"JS · Flask · MongoDB"</span></span></span>
+<span class="code-line"><span class="code-ln">5</span><span>  },</span></span>
+<span class="code-line"><span class="code-ln">6</span><span>  <span class="tok-muted">"Omar"</span>: {</span></span>
+<span class="code-line"><span class="code-ln">7</span><span>    <span class="tok-muted">"role"</span>: <span class="tok-accent">"Front-end Partner"</span>,</span></span>
+<span class="code-line"><span class="code-ln">8</span><span>    <span class="tok-muted">"stack"</span>: <span class="tok-accent">"HTML · CSS · JS · React"</span></span></span>
+<span class="code-line"><span class="code-ln">9</span><span>  }</span></span>
+<span class="code-line"><span class="code-ln">10</span><span>}</span></span></code></pre>
+
+            <pre class="profile-code" data-panel="shipped" hidden><code><span class="code-line"><span class="code-ln">1</span><span><span class="tok-muted"># Production deployments</span></span></span>
+<span class="code-line"><span class="code-ln">2</span><span><span class="tok-accent">✓</span> A Store          <span class="tok-muted">→ Railway (Live)</span></span></span>
+<span class="code-line"><span class="code-ln">3</span><span><span class="tok-accent">✓</span> Daftar Al-Mutjar <span class="tok-muted">→ GH Pages (Live)</span></span></span>
+<span class="code-line"><span class="code-ln">4</span><span></span></span>
+<span class="code-line"><span class="code-ln">5</span><span><span class="tok-muted"># Active learning lab</span></span></span>
+<span class="code-line"><span class="code-ln">6</span><span><span class="tok-key">~</span> AI agents        <span class="tok-muted">→ Python experiments</span></span></span></code></pre>
+          </div>
+
+          <div class="profile-card-foot">
+            <span class="mini-chip">
+              <span class="mini-dot" aria-hidden="true"></span>
+              Deployed on Railway
+            </span>
+            <span class="mini-chip">GitHub Pages</span>
+            <span class="mini-chip">Git Workflow</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section-divider" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" data-i18n="eyebrowAbout">01 · About</p>
+          <h2 class="section-title" data-i18n="aboutTitle">Practical web apps, built from interface to backend.</h2>
+          <p class="section-desc" data-i18n="aboutDesc">
+            Turning everyday needs—buying study books, tracking shop accounts, or automating tasks—into clean, working software.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p data-i18n-html="aboutP1">
+              I am <strong>Abdulrahman Hany</strong>, a front-end and Python developer. On the interface side, I work directly with <strong>HTML, CSS, and JavaScript</strong> to keep layouts responsive, fast, and comfortable on every screen.
+            </p>
+            <p data-i18n-html="aboutP2">
+              On the server side, I build with <strong>Python, Flask, and MongoDB</strong>. Together with my partner <strong>Omar</strong>—who focuses on front-end UI and React—we built and shipped <strong>A Store</strong>, an Arabic bookstore for teacher-written study books hosted on Railway.
+            </p>
+            <p data-i18n-html="aboutP3">
+              Alongside live client-ready tools like <strong>Daftar Al-Mutjar</strong>, I experiment with small <strong>AI agents in Python</strong> as a hands-on learning project to understand tools, prompts, and simple workflows.
+            </p>
+          </div>
+
+          <div class="highlights reveal">
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="8" y1="14" x2="12" y2="14"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-title" data-i18n="hl1Title">Front-end &amp; React interfaces</h3>
+                <p class="highlight-text" data-i18n="hl1Text">Responsive, accessible layouts built with HTML, CSS, JavaScript, and React components.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-title" data-i18n="hl2Title">Python, Flask &amp; MongoDB</h3>
+                <p class="highlight-text" data-i18n="hl2Text">Clean backend routes, structured data storage, and live deployments on Railway.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 7h16"></path>
+                  <path d="M10 11l-4 4 4 4"></path>
+                  <path d="M20 15H6"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-title" data-i18n="hl3Title">Arabic-first RTL apps</h3>
+                <p class="highlight-text" data-i18n="hl3Text">Natural right-to-left interfaces designed specifically for Arabic students and shop owners.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Compact 3-step workflow strip -->
+        <div class="process-strip reveal" aria-label="How we build">
+          <div class="process-step">
+            <span class="process-num">01</span>
+            <div>
+              <h3 class="process-title" data-i18n="step1Title">Understand the workflow</h3>
+              <p class="process-text" data-i18n="step1Text">Map the real task—whether ordering a book or logging a daily sale—before writing code.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="process-num">02</span>
+            <div>
+              <h3 class="process-title" data-i18n="step2Title">Build front-to-back</h3>
+              <p class="process-text" data-i18n="step2Text">Pair fast, mobile-ready screens with clean Python routes and MongoDB collections.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="process-num">03</span>
+            <div>
+              <h3 class="process-title" data-i18n="step3Title">Ship &amp; refine</h3>
+              <p class="process-text" data-i18n="step3Text">Deploy live on Railway or GitHub Pages, track changes in Git, and improve from real use.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section-divider" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" data-i18n="eyebrowSkills">02 · Skills</p>
+          <h2 class="section-title" data-i18n="skillsTitle">Tools we build with every day.</h2>
+          <p class="section-desc" data-i18n="skillsDesc">
+            A focused set of front-end, backend, database, and version-control technologies across Abdulrahman and Omar.
+          </p>
+        </div>
+
+        <div class="skills-toolbar reveal">
+          <div class="filter-group" role="tablist" aria-label="Filter skills by category">
+            <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all" data-i18n="filterAll">All</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="frontend" data-i18n="filterFrontend">Front-end</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="backend" data-i18n="filterBackend">Back-end &amp; Data</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="workflow" data-i18n="filterWorkflow">Workflow</button>
+          </div>
+          <span class="skills-count" id="skillsCount">8 skills</span>
+        </div>
+
+        <div class="skills-grid reveal" id="skillsGrid">
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="skill-owner" data-i18n="ownerBoth">A &amp; O</span>
+            </div>
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-desc" data-i18n="skHtml">Semantic structure, clean forms, and accessible LTR &amp; RTL markup.</p>
+            <span class="skill-cat" data-i18n="catFrontend">Front-end</span>
+          </article>
+
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+              </span>
+              <span class="skill-owner" data-i18n="ownerBoth">A &amp; O</span>
+            </div>
+            <h3 class="skill-name">CSS</h3>
+            <p class="skill-desc" data-i18n="skCss">Responsive Grid &amp; Flexbox layouts, custom properties, and polished themes.</p>
+            <span class="skill-cat" data-i18n="catFrontend">Front-end</span>
+          </article>
+
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </span>
+              <span class="skill-owner" data-i18n="ownerBoth">A &amp; O</span>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc" data-i18n="skJs">Interactive UI, client-side state, filters, and API integration without bloat.</p>
+            <span class="skill-cat" data-i18n="catFrontend">Front-end</span>
+          </article>
+
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <circle cx="12" cy="12" r="2.2"></circle>
+                  <ellipse cx="12" cy="12" rx="10" ry="4"></ellipse>
+                  <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse>
+                  <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse>
+                </svg>
+              </span>
+              <span class="skill-owner" data-i18n="ownerOmar">Omar</span>
+            </div>
+            <h3 class="skill-name">React</h3>
+            <p class="skill-desc" data-i18n="skReact">Component-based screens, reusable UI patterns, and interactive front-end flows.</p>
+            <span class="skill-cat" data-i18n="catFrontend">Front-end</span>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </span>
+              <span class="skill-owner" data-i18n="ownerAbdo">Abdulrahman</span>
+            </div>
+            <h3 class="skill-name">Python</h3>
+            <p class="skill-desc" data-i18n="skPy">Backend application logic, automation scripts, and small AI agent experiments.</p>
+            <span class="skill-cat" data-i18n="catBackend">Back-end &amp; Data</span>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 3h6"></path>
+                  <path d="M10 3v6l-5.2 9.4A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.6L14 9V3"></path>
+                  <path d="M7.5 16h9"></path>
+                </svg>
+              </span>
+              <span class="skill-owner" data-i18n="ownerAbdo">Abdulrahman</span>
+            </div>
+            <h3 class="skill-name">Flask</h3>
+            <p class="skill-desc" data-i18n="skFlask">Lightweight web routing, templates, and REST endpoints for Python web apps.</p>
+            <span class="skill-cat" data-i18n="catBackend">Back-end &amp; Data</span>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </span>
+              <span class="skill-owner" data-i18n="ownerAbdo">Abdulrahman</span>
+            </div>
+            <h3 class="skill-name">MongoDB</h3>
+            <p class="skill-desc" data-i18n="skMongo">Flexible document storage for book catalogs, user data, and records.</p>
+            <span class="skill-cat" data-i18n="catBackend">Back-end &amp; Data</span>
+          </article>
+
+          <article class="skill-card" data-category="workflow">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <circle cx="18" cy="12" r="3"></circle>
+                  <path d="M6 9v6"></path>
+                  <path d="M9 6h2a4 4 0 0 1 4 4v0"></path>
+                </svg>
+              </span>
+              <span class="skill-owner" data-i18n="ownerBoth">A &amp; O</span>
+            </div>
+            <h3 class="skill-name">Git</h3>
+            <p class="skill-desc" data-i18n="skGit">Branching, clean commit history, and collaborating on shared repositories.</p>
+            <span class="skill-cat" data-i18n="catWorkflow">Workflow</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section-divider" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" data-i18n="eyebrowProjects">03 · Projects</p>
+          <h2 class="section-title" data-i18n="projectsTitle">Live web apps in production.</h2>
+          <p class="section-desc" data-i18n="projectsDesc">
+            Two live web applications built end to end: an Arabic bookstore and an Arabic ledger app for shop owners. Click any preview to inspect it fullscreen.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Featured Project 1: A Store -->
+          <article class="project-card featured reveal">
+            <div class="project-media">
+              <div class="browser-frame" dir="ltr">
+                <div class="browser-chrome">
+                  <div class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                  <div class="browser-url">
+                    <span class="url-live-dot" aria-hidden="true"></span>
+                    a-store-production.up.railway.app
+                  </div>
+                  <button
+                    class="zoom-btn"
+                    type="button"
+                    data-lightbox-src="image/a-store.jpg"
+                    data-lightbox-title="A Store"
+                    data-lightbox-url="https://a-store-production.up.railway.app"
+                    aria-label="Preview A Store screenshot fullscreen"
+                    title="Fullscreen preview"
+                  >
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <polyline points="9 21 3 21 3 15"></polyline>
+                      <line x1="21" y1="3" x2="14" y2="10"></line>
+                      <line x1="3" y1="21" x2="10" y2="14"></line>
+                    </svg>
+                  </button>
+                </div>
+                <button
+                  class="media-zoom-trigger"
+                  type="button"
+                  data-lightbox-src="image/a-store.jpg"
+                  data-lightbox-title="A Store"
+                  data-lightbox-url="https://a-store-production.up.railway.app"
+                  aria-label="Open A Store preview"
+                >
+                  <img
+                    src="image/a-store.jpg"
+                    alt="A Store home page: Arabic bookstore for teacher-written study books"
+                    loading="lazy"
+                    data-fallback-label="image/a-store.jpg"
+                  />
+                  <span class="media-overlay" aria-hidden="true">
+                    <span class="media-overlay-pill" data-i18n="zoomLabel">Expand preview</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-label">
+                  <span class="live-dot-inline" aria-hidden="true"></span>
+                  <span data-i18n="proj1Badge">Live · Featured</span>
+                </span>
+                <span class="project-label neutral" data-i18n="proj1Host">Railway</span>
+              </div>
+
+              <h3 class="project-title">A Store</h3>
+
+              <p class="project-desc" data-i18n="proj1Desc">
+                An online Arabic bookstore for teacher-written study books. Powered by a Python backend and MongoDB to organize and serve books cleanly, built together with Omar and deployed on Railway.
+              </p>
+
+              <ul class="project-details-list">
+                <li data-i18n="proj1Pt1">Python backend handling catalog and store logic</li>
+                <li data-i18n="proj1Pt2">MongoDB database for books and storefront data</li>
+                <li data-i18n="proj1Pt3">Co-developed with Omar and hosted live on Railway</li>
+              </ul>
+
+              <ul class="project-tags" aria-label="Technologies used in A Store">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>MongoDB</li>
+                <li>Railway</li>
+                <li>Arabic UI</li>
+              </ul>
+
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://a-store-production.up.railway.app" target="_blank" rel="noopener">
+                  <span data-i18n="openLiveSite">Open live site</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <button class="btn btn-secondary btn-sm" type="button" data-case-study="astore" data-i18n="caseStudyBtn">
+                  Case study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Project 2: Daftar Al-Mutjar (reversed layout on desktop) -->
+          <article class="project-card featured reverse reveal">
+            <div class="project-media">
+              <div class="browser-frame" dir="ltr">
+                <div class="browser-chrome">
+                  <div class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                  <div class="browser-url">
+                    <span class="url-live-dot" aria-hidden="true"></span>
+                    alqnasarlby48-prog.github.io/daftar-almutjar
+                  </div>
+                  <button
+                    class="zoom-btn"
+                    type="button"
+                    data-lightbox-src="image/daftar.jpg"
+                    data-lightbox-title="Daftar Al-Mutjar"
+                    data-lightbox-url="https://alqnasarlby48-prog.github.io/daftar-almutjar/"
+                    aria-label="Preview Daftar Al-Mutjar screenshot fullscreen"
+                    title="Fullscreen preview"
+                  >
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <polyline points="9 21 3 21 3 15"></polyline>
+                      <line x1="21" y1="3" x2="14" y2="10"></line>
+                      <line x1="3" y1="21" x2="10" y2="14"></line>
+                    </svg>
+                  </button>
+                </div>
+                <button
+                  class="media-zoom-trigger"
+                  type="button"
+                  data-lightbox-src="image/daftar.jpg"
+                  data-lightbox-title="Daftar Al-Mutjar"
+                  data-lightbox-url="https://alqnasarlby48-prog.github.io/daftar-almutjar/"
+                  aria-label="Open Daftar Al-Mutjar preview"
+                >
+                  <img
+                    src="image/daftar.jpg"
+                    alt="Daftar Al-Mutjar dashboard: an Arabic ledger for shop owners"
+                    loading="lazy"
+                    data-fallback-label="image/daftar.jpg"
+                  />
+                  <span class="media-overlay" aria-hidden="true">
+                    <span class="media-overlay-pill" data-i18n="zoomLabel">Expand preview</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-label">
+                  <span class="live-dot-inline" aria-hidden="true"></span>
+                  <span data-i18n="proj2Badge">Live · Web App</span>
+                </span>
+                <span class="project-label neutral" data-i18n="proj2Host">Arabic · RTL</span>
+              </div>
+
+              <h3 class="project-title" data-i18n="proj2Title">Daftar Al-Mutjar</h3>
+
+              <p class="project-desc" data-i18n="proj2Desc">
+                A ledger web app for shop owners: record sales, purchases, and expenses, follow each account balance, and review the whole month at a glance in a clean right-to-left Arabic interface.
+              </p>
+
+              <ul class="project-details-list">
+                <li data-i18n="proj2Pt1">Track sales, purchases, and daily shop expenses</li>
+                <li data-i18n="proj2Pt2">Follow individual account balances with monthly summaries</li>
+                <li data-i18n="proj2Pt3">Native Arabic RTL layout built with plain HTML, CSS, and JS</li>
+              </ul>
+
+              <ul class="project-tags" aria-label="Technologies used in Daftar Al-Mutjar">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>RTL</li>
+                <li>GitHub Pages</li>
+              </ul>
+
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://alqnasarlby48-prog.github.io/daftar-almutjar/" target="_blank" rel="noopener">
+                  <span data-i18n="openLiveApp">Open live app</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <button class="btn btn-secondary btn-sm" type="button" data-case-study="daftar" data-i18n="caseStudyBtn">
+                  Case study
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Subtle lab / ongoing experiments strip -->
+        <div class="lab-strip reveal">
+          <div class="lab-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+            </svg>
+          </div>
+          <div class="lab-copy">
+            <span class="lab-tag" data-i18n="labTag">Side Lab</span>
+            <p data-i18n="labText">
+              Alongside live web apps, Abdulrahman builds small AI agents in Python as a hands-on learning project exploring tool calls and automation workflows.
+            </p>
+          </div>
+          <a class="inline-link" href="https://github.com/alqnasarlby48-prog" target="_blank" rel="noopener">
+            <span data-i18n="labLink">View GitHub</span>
+            <svg class="dir-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section-divider" id="team">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" data-i18n="eyebrowTeam">04 · Team</p>
+          <h2 class="section-title" data-i18n="teamTitle">People behind the builds.</h2>
+          <p class="section-desc" data-i18n="teamDesc">
+            Combining clean front-end engineering and Python backends to ship real projects together.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <!-- Team Card 1: Abdulrahman Hany -->
+          <article class="team-card reveal">
+            <div class="team-head">
+              <div class="avatar" aria-hidden="true">AH</div>
+              <div>
+                <h3 class="team-name" data-i18n="abdoName">Abdulrahman Hany</h3>
+                <p class="team-role" data-i18n="abdoRole">Front-end and Python developer</p>
+              </div>
+            </div>
+
+            <p class="team-bio" data-i18n="abdoBio">
+              Builds responsive web interfaces with HTML, CSS, and JavaScript, pairs them with Python, Flask, and MongoDB backends, and explores small AI agents in Python.
+            </p>
+
+            <div class="team-meta-row">
+              <span class="team-credit" data-i18n="abdoCredits">Built: A Store · Daftar Al-Mutjar</span>
+            </div>
+
+            <ul class="project-tags" aria-label="Abdulrahman Hany's skills">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>Flask</li>
+              <li>MongoDB</li>
+              <li>Git</li>
+            </ul>
+
+            <div class="team-links">
+              <a class="inline-link" href="#contact">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span data-i18n="teamContact">Contact</span>
+              </a>
+              <a class="inline-link" href="https://github.com/alqnasarlby48-prog" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Team Card 2: Omar -->
+          <article class="team-card reveal">
+            <div class="team-head">
+              <div class="avatar avatar-partner" aria-hidden="true">O</div>
+              <div>
+                <h3 class="team-name" data-i18n="omarName">Omar</h3>
+                <p class="team-role" data-i18n="omarRole">Front-end developer and partner on A Store</p>
+              </div>
+            </div>
+
+            <p class="team-bio" data-i18n="omarBio">
+              Builds the interface side of A Store with HTML, CSS, and JavaScript, and works in React for clean, component-based screens.
+            </p>
+
+            <div class="team-meta-row">
+              <span class="team-credit" data-i18n="omarCredits">Co-built: A Store</span>
+            </div>
+
+            <ul class="project-tags" aria-label="Omar's skills">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+            </ul>
+
+            <div class="team-links">
+              <a class="inline-link" href="https://a-store-production.up.railway.app" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span data-i18n="omarWorkLink">See A Store live</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section-divider" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-left">
+            <p class="section-eyebrow" data-i18n="eyebrowContact">05 · Contact</p>
+            <h2 class="contact-heading" data-i18n="contactTitle">Let's talk about a project or idea.</h2>
+            <p class="contact-desc" data-i18n="contactDesc">
+              Reach out directly by email, explore our live repositories on GitHub, or compose a quick project message right here.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-info">
+                    <div class="contact-label" data-i18n="emailLabel">Email</div>
+                    <div class="contact-value" dir="ltr">alqnasarlby48@gmail.com</div>
+                  </div>
+                </div>
+                <div class="contact-actions">
+                  <button
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Copy email address"
+                    title="Copy email"
+                    data-copy="alqnasarlby48@gmail.com"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                  <a
+                    class="icon-btn"
+                    href="mailto:alqnasarlby48@gmail.com"
+                    aria-label="Send an email"
+                    title="Send email"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-info">
+                    <div class="contact-label">GitHub</div>
+                    <div class="contact-value" dir="ltr">github.com/alqnasarlby48-prog</div>
+                  </div>
+                </div>
+                <div class="contact-actions">
+                  <button
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Copy GitHub URL"
+                    title="Copy GitHub URL"
+                    data-copy="https://github.com/alqnasarlby48-prog"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                  <a
+                    class="icon-btn"
+                    href="https://github.com/alqnasarlby48-prog"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Open GitHub profile"
+                    title="GitHub profile"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Working mailto composer (honest, no fake backend) -->
+          <form class="brief-form" id="briefForm" novalidate>
+            <div class="brief-head">
+              <h3 class="brief-title" data-i18n="briefTitle">Quick message</h3>
+              <p class="brief-sub" data-i18n="briefSub">Opens directly in your email app—no waiting.</p>
+            </div>
+
+            <div class="field">
+              <label for="briefName" data-i18n="briefNameLabel">Your name</label>
+              <input id="briefName" name="name" type="text" placeholder="e.g. Mohamed" data-i18n-ph="briefNamePh" required />
+            </div>
+
+            <div class="field">
+              <label data-i18n="briefTypeLabel">Topic</label>
+              <div class="topic-pills" role="group" aria-label="Message topic">
+                <button class="topic-pill active" type="button" data-topic="Web App" data-i18n="topicWeb">Web App</button>
+                <button class="topic-pill" type="button" data-topic="Online Store" data-i18n="topicStore">Online Store</button>
+                <button class="topic-pill" type="button" data-topic="Arabic RTL Tool" data-i18n="topicRtl">RTL Tool</button>
+                <button class="topic-pill" type="button" data-topic="Collaboration" data-i18n="topicCollab">Collaboration</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="briefMessage" data-i18n="briefMsgLabel">Message</label>
+              <textarea id="briefMessage" name="message" rows="3" placeholder="Tell us briefly what you want to build..." data-i18n-ph="briefMsgPh" required></textarea>
+            </div>
+
+            <div class="brief-actions">
+              <button class="btn btn-primary btn-sm" type="submit">
+                <span data-i18n="briefSend">Open in email app</span>
+                <svg class="dir-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <button class="btn btn-secondary btn-sm" type="button" id="copyBriefBtn" data-i18n="briefCopy">
+                Copy message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       Footer
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        &copy; <span id="year">2026</span>
+        <span data-i18n="footerText">Abdulrahman Hany &amp; Omar. Built with plain HTML, CSS, and JavaScript.</span>
+      </p>
+      <a class="back-to-top" href="#hero">
+        <span data-i18n="backToTop">Back to top</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="19" x2="12" y2="5"></line>
+          <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Screenshot Lightbox -->
+  <div class="modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-lightbox">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="lightboxTitle">Project preview</h3>
+          <a class="modal-sub-link" id="lightboxUrl" href="#" target="_blank" rel="noopener" dir="ltr"></a>
+        </div>
+        <button class="icon-btn" type="button" data-close-modal aria-label="Close preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Case-Study Modal -->
+  <div class="modal" id="caseStudyModal" role="dialog" aria-modal="true" aria-labelledby="csTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-case">
+      <div class="modal-header">
+        <div>
+          <span class="project-label" id="csBadge">Live Web App</span>
+          <h3 class="modal-title" id="csTitle">Project</h3>
+        </div>
+        <button class="icon-btn" type="button" data-close-modal aria-label="Close case study">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="case-body">
+        <div class="case-block">
+          <h4 data-i18n="csProblemLabel">Overview</h4>
+          <p id="csOverview"></p>
+        </div>
+        <div class="case-block">
+          <h4 data-i18n="csHighlightsLabel">Key highlights</h4>
+          <ul id="csHighlights" class="project-details-list"></ul>
+        </div>
+        <div class="case-meta-grid">
+          <div class="case-meta">
+            <span class="meta-label" data-i18n="csBuiltByLabel">Built by</span>
+            <span class="meta-value" id="csTeam"></span>
+          </div>
+          <div class="case-meta">
+            <span class="meta-label" data-i18n="csHostingLabel">Deployment</span>
+            <span class="meta-value" id="csDeploy"></span>
+          </div>
+        </div>
+        <ul class="project-tags" id="csTags"></ul>
+        <div class="case-footer">
+          <a class="btn btn-primary btn-sm" id="csLiveLink" href="#" target="_blank" rel="noopener">
+            <span data-i18n="openLiveSite">Open live site</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+          <button class="btn btn-secondary btn-sm" type="button" data-close-modal data-i18n="closeBtn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
