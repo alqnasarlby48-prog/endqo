@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap");
 
 /* =========================================================
    1. Variables & Base Reset
@@ -64,7 +64,7 @@
   --glass-radius: 20px;
 
   /* Typography & layout tokens */
-  --font-sans: "Cairo", system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-sans: "Almarai", "Segoe UI", Tahoma, Arial, sans-serif;
   --container-max: 1160px;
   --hero-container-max: 920px;
   --radius-pill: 22px;
@@ -72,67 +72,6 @@
   --radius-btn: 12px;
   --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 }
-<style>
-  html { scroll-behavior: smooth; }
-  ::-webkit-scrollbar { width: 10px; }
-  ::-webkit-scrollbar-track { background: #0b1120; }
-  ::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, #38bdf8, #2563eb);
-    border-radius: 10px;
-    border: 2px solid #0b1120;
-  }
-  ::-webkit-scrollbar-thumb:hover { background: #60a5fa; }
-  * { scrollbar-width: thin; scrollbar-color: #38bdf8 #0b1120; }
-
-  #scrollTopBtn {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    width: 48px;
-    height: 48px;
-    border-radius: 12px;
-    border: 1px solid rgba(56, 189, 248, 0.3);
-    background: rgba(15, 23, 42, 0.85);
-    backdrop-filter: blur(8px);
-    color: #38bdf8;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 9999;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(15px);
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-  }
-  #scrollTopBtn.show { opacity: 1; visibility: visible; transform: translateY(0); }
-  #scrollTopBtn:hover {
-    background: #38bdf8;
-    color: #0b1120;
-    transform: translateY(-4px);
-    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.4);
-  }
-</style>
-
-<button id="scrollTopBtn" title="العودة للأعلى" aria-label="العودة للأعلى">
-  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M18 15l-6-6-6 6" />
-  </svg>
-</button>
-
-<script>
-  (function () {
-    const btn = document.getElementById("scrollTopBtn");
-    if (!btn) return;
-    window.addEventListener("scroll", () => {
-      btn.classList.toggle("show", window.scrollY > 300);
-    });
-    btn.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-  })();
-</script>
 /* Light theme */
 :root[data-theme="light"],
 body.light-theme {
@@ -446,7 +385,8 @@ body.light-theme .section-tag {
   font-size: clamp(1.9rem, 3.4vw, 2.65rem);
   line-height: 1.28;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: normal;  /* Arabic script must not be tracked: any letter-spacing breaks the lam-alef join (إلى was rendering as إىل). */
+
 }
 
 .section-subtitle {
@@ -527,7 +467,8 @@ body.light-theme .card-badge {
   font-size: clamp(2.2rem, 4.3vw, 3.4rem);
   line-height: 1.28;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: normal;  /* Arabic script must not be tracked: any letter-spacing breaks the lam-alef join (إلى was rendering as إىل). */
+
   color: var(--text-main);
 }
 
@@ -1950,3 +1891,17 @@ img { max-width: 100%; }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* =========================================================
+   Theme-aware scrollbar (replaces the stray HTML/JS fragment
+   that used to sit inside this stylesheet and broke the cascade)
+   ========================================================= */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--bg-surface); }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--accent-hover), var(--accent));
+  border-radius: 10px;
+  border: 2px solid var(--bg-surface);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--accent-hover); }
+* { scrollbar-width: thin; scrollbar-color: var(--accent) var(--bg-surface); }
