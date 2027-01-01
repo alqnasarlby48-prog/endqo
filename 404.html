@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#060b16">
+  <title>الصفحة غير موجودة | endqo</title>
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <style>
+    .not-found{min-height:100svh;display:grid;place-items:center;text-align:center;padding:40px 20px}
+    .not-found-card{width:min(100%,680px);padding:clamp(28px,6vw,64px);border:1px solid var(--glass-border);border-radius:24px;background:var(--glass-bg);box-shadow:var(--glass-shadow)}
+    .not-found-code{font-size:clamp(4rem,15vw,8rem);line-height:1;font-weight:800;letter-spacing:-.06em;color:var(--accent)}
+    .not-found h1{margin:20px 0 10px;font-size:clamp(1.5rem,4vw,2.3rem)}
+    .not-found p{color:var(--text-muted);line-height:1.9;margin:0 auto 26px;max-width:48ch}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تجاوز إلى المحتوى</a>
+  <main id="main-content" class="not-found" tabindex="-1">
+    <section class="not-found-card" aria-labelledby="error-title">
+      <a class="brand" href="index.html" aria-label="endqo"><img src="assets/img/logo.png" alt="" class="brand-logo" width="30" height="30"><span class="brand-name">endqo</span></a>
+      <div class="not-found-code" aria-hidden="true">404</div>
+      <h1 id="error-title">الصفحة غير موجودة</h1>
+      <p>قد يكون الرابط قد تغيّر، أو تكون الصفحة قد حُذفت. عُد إلى الصفحة الرئيسية لتكمل التصفح.</p>
+      <a class="btn" href="index.html">العودة إلى الرئيسية</a>
+    </section>
+  </main>
+  <script>
+    try {
+      if (localStorage.getItem('endqo_theme') === 'light')
+        document.documentElement.setAttribute('data-theme', 'light');
+      if (localStorage.getItem('endqo_lang') === 'en') {
+        document.documentElement.lang = 'en';
+        document.documentElement.dir = 'ltr';
+        document.title = 'Page not found | endqo';
+        document.querySelector('.skip-link').textContent = 'Skip to content';
+        document.getElementById('error-title').textContent = 'This page could not be found';
+        document.querySelector('.not-found p').textContent =
+          'The link may have changed, or the page may have been removed. Go back to the homepage to continue browsing.';
+        document.querySelector('.not-found .btn').textContent = 'Back to the homepage';
+      }
+    } catch (e) {}
+  </script>
+</body>
+</html>
